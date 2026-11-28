@@ -186,6 +186,10 @@ npm run dev
 | Employee 1 | emp1@spendwise.com | Emp@12345 | Submit expense claims |
 | Employee 2 | emp2@spendwise.com | Emp@12345 | Submit expense claims |
 
+### Demo Data
+
+On startup, the Expense and Budget services each seed 12 monthly demo records from Dec 2025 through Nov 2026 only when their respective tables are empty. Demo expenses are labeled `DEMO SAMPLE`, remain in `DRAFT`, and use the `Demo - Engineering` department; demo budgets use that same department. Existing expense or budget data is never overwritten, and a non-empty table is not supplemented with demo records.
+
 ---
 
 ## Microservices - Full Detail

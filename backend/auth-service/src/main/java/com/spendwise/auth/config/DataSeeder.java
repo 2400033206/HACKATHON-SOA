@@ -10,7 +10,7 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Component;
 
 /**
- * DataSeeder - automatically creates demo users when the app starts.
+ * DataSeeder - automatic ally creates demo users when the app starts.
  * This only runs if the users table is empty.
  *
  * DEMO CREDENTIALS (for testing and academic demonstration):
